@@ -1,0 +1,4 @@
+SpeechRecognition
+httpx
+python-dotenv
+ollama

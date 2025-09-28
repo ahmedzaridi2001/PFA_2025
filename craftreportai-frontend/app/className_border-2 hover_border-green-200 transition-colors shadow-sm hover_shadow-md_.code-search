@@ -1,0 +1,29 @@
+# Query: className="border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md"
+# ContextLines: 1
+
+6 results - 1 file
+
+app/page.tsx:
+  135            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+  136:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  137                <CardHeader>
+
+  145  
+  146:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  147                <CardHeader>
+
+  155  
+  156:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  157                <CardHeader>
+
+  165  
+  166:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  167                <CardHeader>
+
+  175  
+  176:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  177                <CardHeader>
+
+  185  
+  186:             <Card className="bg-white dark:bg-gray-800 border-2 hover:border-green-200 transition-colors shadow-sm hover:shadow-md">
+  187                <CardHeader>
